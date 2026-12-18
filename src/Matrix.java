@@ -60,11 +60,11 @@ public class Matrix {
             return 0;
         }
     }
-    public int[] sumTodasColumn(){
-        int[] sum= new int[array.length];
-        for (int i=0;i<array.length;i++){
-            for (int j=0;j<array[i].length;j++){
-                sum[j]=sum[j]+array[i][j];
+    public int[] sumTodasColumn() {
+        int[] sum = new int[array[0].length];
+        for (int i = 0; i < array.length; i++) {
+            for (int j = 0; j < array[0].length; j++) {
+                sum[j] = sum[j] + array[i][j];
             }
         }
         return sum;
@@ -86,5 +86,9 @@ public class Matrix {
         } else {
             return 0;
         }
+    }
+
+    public double mediaTotal(){
+        return (double) sumTotal() /(array.length*array[0].length);
     }
 }
